@@ -1,78 +1,29 @@
-# 👋 Hello, I'm Daniel — aka DevTeam
+# DevTeam
 
-I'm a solo founder, developer, strategist, and maker.  
-I build web-based tools and platforms that solve real-world problems —  
-from lightweight 1-page apps to full-scale SaaS systems.
+Hi, I'm Daniel. I build and run web products and apps at DevTeam, mostly with Laravel, Livewire and Flutter on AWS and Cloudflare.
 
----
+## Products
 
-## 🧠 What I Do
+**Korea**
+- [DevTeam Korea](https://www.devteam.co.kr): MVP, AI, web and app development
+- [DevTeam Test](https://www.devteam-test.com): free website check for speed, security, SEO and AI search
+- [SEO GEO](https://www.seogeo.co.kr): SEO and AI-search (GEO/AEO) optimization
+- [Website Design](https://www.websitedesign.co.kr) · [Law Firm Website](https://www.lawfirmwebsite.co.kr): websites for small businesses and law firms
 
-- 💡 **Business Strategist**  
-  I ideate and launch scalable, efficient, automation-driven platforms.
+**Global**
+- [DevTeam Works](https://www.devteam-works.com): custom web and app development
+- [Web-PSQC](https://www.web-psqc.com): website speed and quality test
+- [Spreadiom](https://www.spreadiom.com): sell ad space on your website directly
+- [AD on Live](https://www.adonlive.com): pay-per-minute QR ads for live streams
+- [NoBorder Shop](https://www.nobordermarket.org): free open-source online shop ([source](https://github.com/devteam200ok/noborder-shop))
+- [Hire From Korea](https://www.hirefromkorea.com) · [HireVietDev](https://www.hirevietdev.com): hiring Korean and Vietnamese talent
+- [DevTeam App](https://www.devteam-app.com) · [DevTeam Lab](https://www.devteam-lab.com): developer tools and web tech demos
 
-- 💻 **Full-Stack Developer**  
-  20+ years of experience building secure, scalable, and high-performance applications.
+**Thailand**
+- [Smile Taxi](https://www.smiletaxiservice.com): taxi and airport transfers
+- [ThaiQROrder](https://www.thaiqrorder.com): QR ordering and POS for restaurants
+- [ThaiWebBuilder](https://www.thaiwebbuilder.com): business websites on your own domain
 
-  **Primary Tech Stack**  
-  `Laravel` · `Livewire` · `Blade` · `PHP` · `MySQL` · `Bootstrap` · `AWS` · `cPanel` · `Flutter`
-
-  **Frontend**  
-  HTML · CSS · JavaScript · Bootstrap · Livewire · Blade · Vue · Nuxt · React · Next.js
-
-  **Backend**  
-  Laravel · PHP · Python · Django · Java · Spring
-
-  **Database**  
-  MySQL · PostgreSQL · MariaDB
-
-  **Mobile**  
-  Flutter (cross-platform Android/iOS development)
-
-  **DevOps & Hosting**  
-  AWS EC2/S3/CloudFront · Route53 · ACM · cPanel · DigitalOcean
-
-  > I build custom software platforms that power real businesses — from concept to cloud.
-
-- 🤖 **AI Integrator**  
-  I build AI-powered chatbots, translation tools, document workflows, and assistants.
-
-- 🛠️ **1-Page App Builder**  
-  Creator of [RunLab.cc](https://runlab.cc) — a growing library of powerful micro tools.
-
-- 🧾 **SaaS Architect**  
-  Founder of [DevTeam App](https://devteam-app.com) and [DevTeam Lab](https://devteam-lab.com),  
-  where I develop and sell reusable software components and AI-powered services.
-
-- 🎯 **Client Solution Partner**  
-  At [DevTeam Works](https://devteam-works.com), I offer tailored development for clients  
-  who need fast, practical, and scalable results.
-
----
-
-## 🧳 Projects I'm Building
-
-- [RunLab.cc](https://runlab.cc) → 1-page tools, no ads, no login, just utility.  
-- [Spreadiom](https://spreadiom.com) → Automated banner ad manager for blogs & forums.  
-- … and more to come.
-
----
-
-## 📹 I Share
-
-- Weekly 1-page app demos via [YouTube Shorts](https://youtube.com/@devteam200ok)
-- GitHub repositories of open-source tools
-- Business ideas and development insights via blog and forum posts
-
----
-
-## 🔗 Contact & Connect
-
-- 🌐 https://devteam-works.com/contact  
-
----
-
-> *“Build fast, build real, build value. Then ship.”*  
-> — My principle as a lifelong maker.
-
-_Last updated: May 26, 2025_
+## Contact
+- Korea: https://www.devteam.co.kr
+- Global: https://www.devteam-works.com
